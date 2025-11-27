@@ -41,7 +41,7 @@ import { sanitize } from "@/lib/utils";
   - autoConnect: false -> จะเชื่อมต่อเมื่อเราสั่ง socket.connect()
   - การออกแบบนี้ทำให้หลายๆ component สามารถ reuse instance เดียวกันได้
 */
-const socket = io("http://localhost:4000", {
+const socket = io("ghost-backend-production-902b.up.railway.app", {
     autoConnect: false,
 });
 
